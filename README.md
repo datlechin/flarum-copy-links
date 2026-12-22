@@ -1,14 +1,19 @@
 # Copy Links
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-copy-links.svg)](https://packagist.org/packages/datlechin/flarum-copy-links) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-copy-links.svg)](https://packagist.org/packages/datlechin/flarum-copy-links)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-copy-links.svg)](https://packagist.org/packages/datlechin/flarum-copy-links) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-copy-links.svg)](https://packagist.org/packages/datlechin/flarum-copy-links)
 
-A [Flarum](http://flarum.org) extension. Adds 'Copy Link' controls to posts, discussions and users card.
+A [Flarum](https://flarum.org) extension. Adds Copy Link buttons to the post, discussion and user controls.
 
 ![](https://i.imgur.com/8Z0uPIq.png)
 
+## Features
+
+- Adds a "Copy Link" button to the controls of discussions, posts and user cards.
+- Copies the full URL of the discussion, post or user profile to the clipboard.
+
 ## Installation
 
-Install with composer:
+Requires Flarum 2.0.
 
 ```sh
 composer require datlechin/flarum-copy-links:"*"
