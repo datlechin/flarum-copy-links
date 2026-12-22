@@ -1,7 +1,9 @@
 import app from 'flarum/forum/app';
 
 export default function copyLink(path: string): void {
-  writeText(window.location.origin + path).then(
+  const url = app.forum.attribute<string>('baseOrigin') + path;
+
+  writeText(url).then(
     () => app.alerts.show({ type: 'success' }, app.translator.trans('datlechin-copy-links.forum.copy_link.copied_message')),
     () => app.alerts.show({ type: 'error' }, app.translator.trans('datlechin-copy-links.forum.copy_link.error_message'))
   );
