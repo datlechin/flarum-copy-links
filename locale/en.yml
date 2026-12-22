@@ -10,6 +10,7 @@ datlechin-copy-links:
     # These translations are used by the alerts shown after copying a link.
     copy_link:
       copied_message: Link copied to clipboard.
+      error_message: Could not copy the link.
 
     # These translations are used by the discussion control buttons.
     discussion_controls:

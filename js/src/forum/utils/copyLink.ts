@@ -1,17 +1,15 @@
 import app from 'flarum/forum/app';
 
 export default function copyLink(path: string): void {
-  writeText(window.location.origin + path);
-
-  app.alerts.show({ type: 'success' }, app.translator.trans('datlechin-copy-links.forum.copy_link.copied_message'));
+  writeText(window.location.origin + path).then(
+    () => app.alerts.show({ type: 'success' }, app.translator.trans('datlechin-copy-links.forum.copy_link.copied_message')),
+    () => app.alerts.show({ type: 'error' }, app.translator.trans('datlechin-copy-links.forum.copy_link.error_message'))
+  );
 }
 
 // The Clipboard API only exists on HTTPS pages and localhost.
-function writeText(text: string): void {
-  if (navigator.clipboard) {
-    navigator.clipboard.writeText(text);
-    return;
-  }
+function writeText(text: string): Promise<void> {
+  if (navigator.clipboard) return navigator.clipboard.writeText(text);
 
   const textarea = document.createElement('textarea');
   textarea.value = text;
@@ -19,6 +17,9 @@ function writeText(text: string): void {
   textarea.style.top = '0';
   document.body.append(textarea);
   textarea.select();
-  document.execCommand('copy');
+
+  const copied = document.execCommand('copy');
   textarea.remove();
+
+  return copied ? Promise.resolve() : Promise.reject();
 }
