@@ -4,8 +4,8 @@ export default function copyLink(path: string): void {
   const url = app.forum.attribute<string>('baseOrigin') + path;
 
   writeText(url).then(
-    () => app.alerts.show({ type: 'success' }, app.translator.trans('datlechin-copy-links.forum.copy_link.copied_message')),
-    () => app.alerts.show({ type: 'error' }, app.translator.trans('datlechin-copy-links.forum.copy_link.error_message'))
+    () => app.alerts.show({ type: 'success' }, app.translator.trans('datlechin-copy-links.forum.link_copied_message')),
+    () => app.alerts.show({ type: 'error' }, app.translator.trans('datlechin-copy-links.forum.link_copy_failed_message'))
   );
 }
 
