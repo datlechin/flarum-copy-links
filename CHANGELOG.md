@@ -8,9 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
-- **Breaking:** Requires Flarum 2.0.
-- **Breaking:** The translation key `datlechin-copy-links.forum.copy_link_button` is split into `datlechin-copy-links.forum.discussion_controls.copy_link_button`, `datlechin-copy-links.forum.post_controls.copy_link_button` and `datlechin-copy-links.forum.user_controls.copy_link_button`.
-- **Breaking:** The translation key `datlechin-copy-links.forum.link_copied_message` is renamed to `datlechin-copy-links.forum.copy_link.copied_message`.
+- Requires Flarum 2.0 stable.
 
 ### Fixed
 
